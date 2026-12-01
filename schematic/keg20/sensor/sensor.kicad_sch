@@ -4706,12 +4706,6 @@
 		(uuid "0bc89267-e44b-4f55-952f-58a960964dee")
 	)
 	(junction
-		(at 74.93 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "33ffacbf-57c1-4b47-bbba-0c4de88d6cd3")
-	)
-	(junction
 		(at 213.36 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4740,6 +4734,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "726b1d33-819c-46de-98b6-ebfbd38abc20")
+	)
+	(junction
+		(at 77.47 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "73e98cc1-25b1-4436-a0e9-a1e744f2ba84")
 	)
 	(junction
 		(at 200.66 66.04)
@@ -4776,12 +4776,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "932d33ae-70c1-4a55-9f0a-9d218a6dd9dd")
-	)
-	(junction
-		(at 85.09 91.44)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a67d81d4-9dd4-4ec2-a79e-da37b488b61a")
 	)
 	(junction
 		(at 177.8 66.04)
@@ -4824,6 +4818,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f19cf608-5823-4222-84d2-54c9e72c14d1")
+	)
+	(junction
+		(at 87.63 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f6c28850-212f-45ec-b3f7-a6b76935a5ff")
 	)
 	(junction
 		(at 124.46 60.96)
@@ -4914,6 +4914,16 @@
 			(type default)
 		)
 		(uuid "04b6b645-c5ba-405e-8446-9ec80b56be1f")
+	)
+	(wire
+		(pts
+			(xy 87.63 91.44) (xy 91.44 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "052b6be0-7c31-4daf-ab08-c70bb0b6f322")
 	)
 	(wire
 		(pts
@@ -5017,16 +5027,6 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 88.9) (xy 74.93 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1c7989e8-6e6e-48a9-ab8e-061d34455e77")
-	)
-	(wire
-		(pts
 			(xy 203.2 81.28) (xy 226.06 81.28)
 		)
 		(stroke
@@ -5084,6 +5084,16 @@
 			(type default)
 		)
 		(uuid "26e6ceff-cb09-432e-931a-015e4a8d9863")
+	)
+	(wire
+		(pts
+			(xy 77.47 88.9) (xy 77.47 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27c0fc4d-fe70-45c8-bb4b-59a8708d156b")
 	)
 	(wire
 		(pts
@@ -5237,6 +5247,16 @@
 	)
 	(wire
 		(pts
+			(xy 87.63 91.44) (xy 87.63 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55a5e1b0-d3c3-4cbc-82f3-b814a399025b")
+	)
+	(wire
+		(pts
 			(xy 135.89 43.18) (xy 133.35 43.18)
 		)
 		(stroke
@@ -5357,7 +5377,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 88.9) (xy 91.44 88.9)
+			(xy 72.39 88.9) (xy 77.47 88.9)
 		)
 		(stroke
 			(width 0)
@@ -5587,7 +5607,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 91.44) (xy 91.44 91.44)
+			(xy 72.39 91.44) (xy 87.63 91.44)
 		)
 		(stroke
 			(width 0)
@@ -5624,6 +5644,16 @@
 			(type default)
 		)
 		(uuid "a37846e3-9bdd-472b-b466-9116ec3da26c")
+	)
+	(wire
+		(pts
+			(xy 77.47 88.9) (xy 91.44 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a506dc50-3abf-46df-9978-de20d592a036")
 	)
 	(wire
 		(pts
@@ -10992,7 +11022,7 @@
 	)
 	(symbol
 		(lib_id "Diode:BAT54J")
-		(at 85.09 95.25 270)
+		(at 77.47 97.79 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11002,7 +11032,7 @@
 		(dnp no)
 		(uuid "a904490b-c0a0-401f-b949-ff7c002c24e1")
 		(property "Reference" "D2"
-			(at 80.01 94.234 90)
+			(at 82.55 98.806 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11012,7 +11042,7 @@
 			)
 		)
 		(property "Value" "BAT54J"
-			(at 80.01 96.52 90)
+			(at 82.55 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11022,7 +11052,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-323F"
-			(at 85.09 95.25 90)
+			(at 77.47 97.79 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11033,7 +11063,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54J.pdf"
-			(at 85.09 95.25 90)
+			(at 77.47 97.79 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11044,7 +11074,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 85.09 95.25 0)
+			(at 77.47 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12250,7 +12280,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 80.01 99.06 0)
+		(at 82.55 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12260,7 +12290,7 @@
 		(dnp no)
 		(uuid "da36c817-b448-4c14-9aaf-3ef9b7526817")
 		(property "Reference" "JP2"
-			(at 80.01 101.092 0)
+			(at 82.55 103.632 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12270,7 +12300,7 @@
 			)
 		)
 		(property "Value" "ONE_WIRE"
-			(at 80.01 102.87 0)
+			(at 82.55 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12280,7 +12310,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 80.01 99.06 0)
+			(at 82.55 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12291,7 +12321,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 80.01 99.06 0)
+			(at 82.55 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12302,7 +12332,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 80.01 99.06 0)
+			(at 82.55 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

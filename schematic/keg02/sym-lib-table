@@ -1,3 +1,5 @@
 (sym_lib_table
-  (lib (name keg02-rescue)(type Legacy)(uri ${KIPRJMOD}/keg02-rescue.lib)(options "")(descr ""))
+	(version 7)
+	(lib (name "keg02-rescue") (type "Legacy") (uri "${KIPRJMOD}/keg02-rescue.lib") (options "") (descr ""))
+	(lib (name "keg02-cache") (type "Legacy") (uri "/home/hejdovi/Projekty/keg_scale/schematic/keg02/keg02-cache.lib") (options "") (descr "Starší knihovna mezipaměti projektu"))
 )
