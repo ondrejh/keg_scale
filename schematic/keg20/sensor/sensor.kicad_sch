@@ -6097,6 +6097,16 @@
 		)
 		(uuid "bc16deab-c6d2-47cc-8d8e-08db4df06c36")
 	)
+	(label "5V_LDO"
+		(at 190.5 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7d0cffe3-8207-4768-a009-42af3626724a")
+	)
 	(label "EXT_5V"
 		(at 39.37 157.48 0)
 		(effects
