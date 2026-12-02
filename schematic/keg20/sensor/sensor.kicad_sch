@@ -2206,6 +2206,273 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Power_Protection:SP0502BAHT"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 5.715 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SP0502BAHT"
+				(at 5.715 0.635 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 5.715 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "http://www.littelfuse.com/~/media/files/littelfuse/technical%20resources/documents/data%20sheets/sp05xxba.pdf"
+				(at 3.175 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "TVS Diode Array, 5.5V Standoff, 2 Channels, SOT-23 package"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "usb esd protection suppression transient"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SP0502BAHT_0_0"
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "SP0502BAHT_0_1"
+				(rectangle
+					(start -4.445 2.54)
+					(end 4.445 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.302 1.016) (xy -3.302 1.27) (xy -1.905 1.27) (xy -1.778 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 2.54) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 -1.27) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -1.905 0) (xy -3.175 0) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -1.27)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.778 1.016) (xy 1.778 1.27) (xy 3.175 1.27) (xy 3.302 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy 1.905 0) (xy 3.175 0) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SP0502BAHT_1_1"
+				(pin passive line
+					(at -2.54 5.08 270)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Regulator_Linear:LP5907MFX-3.3"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -4056,6 +4323,17 @@
 		)
 		(uuid "0cf51d53-711e-4c98-bc68-15a02ecd8541")
 	)
+	(text "RST"
+		(exclude_from_sim no)
+		(at 23.622 89.154 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0fb0af20-970b-453d-9708-906faace3633")
+	)
 	(text "RED"
 		(exclude_from_sim no)
 		(at 254 121.412 90)
@@ -4067,6 +4345,17 @@
 		)
 		(uuid "0fda8c06-b202-498b-ba56-efaa9bac5717")
 	)
+	(text "3V3"
+		(exclude_from_sim no)
+		(at 23.622 80.772 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1b6ab80c-bb03-4b65-9fec-f800e98cf51c")
+	)
 	(text "PDWN: firmware holds low >= 10 ms after power-up, then high.\nR3 keeps the ADC off while the MSP is in reset / BSL.\nSPEED low = 10 SPS, CLKIN low = internal oscillator."
 		(exclude_from_sim no)
 		(at 142.24 120.65 0)
@@ -4077,6 +4366,17 @@
 			(justify left bottom)
 		)
 		(uuid "213a98f7-8ed8-475e-a05c-b299659946e8")
+	)
+	(text "RXD"
+		(exclude_from_sim no)
+		(at 23.622 83.566 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2b18ee04-70c2-464a-baab-52b8e15b3189")
 	)
 	(text "RED"
 		(exclude_from_sim no)
@@ -4100,6 +4400,17 @@
 		)
 		(uuid "3cc86082-5ae7-4eaa-afa6-cc4ab1f6d134")
 	)
+	(text "GND"
+		(exclude_from_sim no)
+		(at 23.876 91.694 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "40563119-b1ba-4c4c-ae55-00b3771dd2d5")
+	)
 	(text "TEST"
 		(exclude_from_sim no)
 		(at 143.51 40.64 0)
@@ -4121,6 +4432,17 @@
 			(justify right)
 		)
 		(uuid "57d5b1c6-1572-4d1b-8a4d-c4f180ef1e3b")
+	)
+	(text "TXD"
+		(exclude_from_sim no)
+		(at 23.622 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5e8a9283-b7d9-47db-848e-89687b241c4f")
 	)
 	(text "RED"
 		(exclude_from_sim no)
@@ -4144,7 +4466,7 @@
 		)
 		(uuid "836c96bf-9478-42f8-ab2a-c6564db58e31")
 	)
-	(text "ESD: place D3, D4, D5 at J1, short path to GND."
+	(text "ESD: place D3, D4 at J1, short path to GND."
 		(exclude_from_sim no)
 		(at 97.79 125.73 0)
 		(effects
@@ -4166,6 +4488,17 @@
 		)
 		(uuid "88a3a6e7-09b9-4269-87de-7ce8218289b2")
 	)
+	(text "E+"
+		(exclude_from_sim no)
+		(at 251.714 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8b6d0d66-38b4-4265-825a-370bb081fc20")
+	)
 	(text "BLACK"
 		(exclude_from_sim no)
 		(at 269.24 157.988 90)
@@ -4176,6 +4509,17 @@
 			(justify right)
 		)
 		(uuid "8e5cfe14-012a-49da-b3d0-49d0a3d62d23")
+	)
+	(text "E-"
+		(exclude_from_sim no)
+		(at 251.714 89.154 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "953744d5-4365-4be6-bcbc-59ed026dc228")
 	)
 	(text "External 5 V +-10 % (5.5 V max at U4). D1: reverse polarity,\nno feed from VSYS into J7. J7 also powers the keg20 board\nthrough J1-6 when it is connected."
 		(exclude_from_sim no)
@@ -4243,6 +4587,17 @@
 		)
 		(uuid "ac4d5061-0666-452e-a60e-4c07d54334d4")
 	)
+	(text "+5V"
+		(exclude_from_sim no)
+		(at 23.622 94.234 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c91cfdbc-2c49-4486-97da-8d025b264d3c")
+	)
 	(text "BLACK"
 		(exclude_from_sim no)
 		(at 251.46 157.988 90)
@@ -4309,6 +4664,17 @@
 		)
 		(uuid "df4ddbae-edda-46d6-b635-d39b0512de4b")
 	)
+	(text "SHIELD"
+		(exclude_from_sim no)
+		(at 251.714 91.948 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e118eaa5-6d03-4094-8e36-778106bd4d2a")
+	)
 	(text "TEST is tied to ESP_TXD through JP3 (BSL entry over UART).\nPower-up with TEST high: reset with TEST low to start.\nNo capacitor on RST: max 1.1 nF with Spy-Bi-Wire."
 		(exclude_from_sim no)
 		(at 50.8 110.49 0)
@@ -4331,6 +4697,17 @@
 		)
 		(uuid "e6e1e945-855e-4907-b54b-209adf85774a")
 	)
+	(text "A-"
+		(exclude_from_sim no)
+		(at 251.714 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f5413b43-d4d1-448b-984c-d30aeb1ee3ae")
+	)
 	(text "J1 -> keg20 board header J1:\n1 +3V3 -> 6   2 ESP_RXD (GPIO17) -> 12\n3 ESP_TXD (GPIO16) -> 11   4 ESP_RST (GPIO9) -> 4\n5 GND -> 5   6 +5V (VSYS) -> 2\nStandalone: pins 3-6 only, JP1 2-3, JP2 closed"
 		(exclude_from_sim no)
 		(at 25.4 63.5 0)
@@ -4341,6 +4718,17 @@
 			(justify left bottom)
 		)
 		(uuid "f626a881-aca8-43b5-98fe-e3d9d6f524a8")
+	)
+	(text "A+"
+		(exclude_from_sim no)
+		(at 251.714 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fcc38830-6959-4d2f-8765-43d0d7302e3b")
 	)
 	(text "WHITE"
 		(exclude_from_sim no)
@@ -4520,52 +4908,6 @@
 	(no_connect
 		(at 137.16 96.52)
 		(uuid "bc9757ee-d3d3-4cf9-a72d-5bb1275eebeb")
-	)
-	(wire
-		(pts
-			(xy 121.92 139.7) (xy 121.92 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1f09fa05-f628-4486-a597-2431629b5af5")
-	)
-	(wire
-		(pts
-			(xy 121.92 142.24) (xy 124.46 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c1fb3521-36ae-46c8-aa23-8f7ccc3c86d0")
-	)
-	(wire
-		(pts
-			(xy 124.46 142.24) (xy 127 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e032ef73-5c93-4cb6-bf2c-12626456ce4e")
-	)
-	(wire
-		(pts
-			(xy 127 142.24) (xy 127 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a28b6203-be79-4590-8742-ba19468d948c")
-	)
-	(junction
-		(at 124.46 142.24)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a334f1b8-241b-4e36-8f0c-1c731820df55")
 	)
 	(wire
 		(pts
@@ -6067,6 +6409,16 @@
 		)
 		(uuid "77f51dab-c667-44a0-b143-b7fb79eec5ed")
 	)
+	(label "5V_LDO"
+		(at 190.5 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7d0cffe3-8207-4768-a009-42af3626724a")
+	)
 	(label "E-"
 		(at 238.76 142.24 0)
 		(effects
@@ -6096,16 +6448,6 @@
 			(justify left bottom)
 		)
 		(uuid "bc16deab-c6d2-47cc-8d8e-08db4df06c36")
-	)
-	(label "5V_LDO"
-		(at 190.5 40.64 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7d0cffe3-8207-4768-a009-42af3626724a")
 	)
 	(label "EXT_5V"
 		(at 39.37 157.48 0)
@@ -7438,8 +7780,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:SMF5V0A")
-		(at 121.92 135.89 270)
+		(lib_id "Power_Protection:SP0502BAHT")
+		(at 124.46 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7447,29 +7789,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "26ef70d7-28fa-4dd4-be6d-62b3bc5d0306")
+		(uuid "417d842e-bcae-4c29-a56f-984ae74f9489")
 		(property "Reference" "D4"
-			(at 116.84 134.87 90)
+			(at 130.81 136.144 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "SMF5.0A"
-			(at 116.84 137.16 90)
+		(property "Value" "PESD3V3S2UT"
+			(at 130.81 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
-			(at 121.92 135.89 90)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 124.46 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7477,10 +7821,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/doc?85881"
-			(at 121.92 135.89 90)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXS2UT_SER.pdf"
+			(at 124.46 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7488,10 +7833,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Description" ""
-			(at 121.92 135.89 0)
+			(at 124.46 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7500,8 +7846,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C46956403"
-			(at 121.92 135.89 0)
+		(property "LCSC" "C7508770"
+			(at 124.46 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7512,104 +7858,18 @@
 			)
 		)
 		(pin "1"
-			(uuid "15de542c-e6b0-4ff4-9f3d-8fb1520623cf")
+			(uuid "b347a124-2713-4890-ab0f-6cf42773cf6f")
 		)
 		(pin "2"
-			(uuid "be21ab91-ba32-449a-8b7c-c97467c9b0cd")
+			(uuid "a63c75e8-a0f4-416d-acf7-acd02a6c67d2")
+		)
+		(pin "3"
+			(uuid "be0124e2-0f3c-4412-94d0-5a105ab9a3fc")
 		)
 		(instances
 			(project "sensor"
 				(path "/f00e49b5-722d-4f9c-8d92-d405db17b71c"
 					(reference "D4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:SMF5V0A")
-		(at 127.0 135.89 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "88cf406a-1ee6-49c2-a8e0-7696f67308d0")
-		(property "Reference" "D5"
-			(at 132.08 134.87 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SMF5.0A"
-			(at 132.08 137.16 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
-			(at 127.0 135.89 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/doc?85881"
-			(at 127.0 135.89 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 127.0 135.89 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C46956403"
-			(at 127.0 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f1b33aa8-87ca-4a0c-a780-be027f9aac61")
-		)
-		(pin "2"
-			(uuid "87b6021c-dbeb-4c97-a86a-a8e2fb4bb7b7")
-		)
-		(instances
-			(project "sensor"
-				(path "/f00e49b5-722d-4f9c-8d92-d405db17b71c"
-					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -11184,7 +11444,7 @@
 				)
 			)
 		)
-		(property "Value" "SS14"
+		(property "Value" "1N5819WS"
 			(at 82.55 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11194,7 +11454,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMA"
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 77.47 97.79 90)
 			(hide yes)
 			(show_name no)
@@ -11226,7 +11486,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2480"
+		(property "LCSC" "C191023"
 			(at 77.47 97.79 0)
 			(hide yes)
 			(show_name no)

@@ -93,7 +93,7 @@ J1 connects to the keg20 board header J1 (`fw20/README.md`). The pin numbers are
                                │      │              └─ J8-2
                                │      └─[ R7 4k7 ]─ 3V3
                              JP2 (open)
-                               └──►|── D2 ──┐  (SS14; anode at JP2, cathode at TXD)
+                               └──►|── D2 ──┐  (1N5819WS; anode at JP2, cathode at TXD)
   2  ESP_RXD ─────[ R6 330R ]───────────────┴─────────────── 11  P1.7 / UCA0TXD / BSLTX
   4  ESP_RST ──┬──[ R1 330R ]──┬──────────────────────────── 4   RST / NMI / SBWTDIO
                D4              ├─[ R2 4k7 ]─ 3V3
@@ -137,9 +137,9 @@ J1 connects to the keg20 board header J1 (`fw20/README.md`). The pin numbers are
 
 ### ESD
 
-D3 (+5V), D4 (ESP_TXD) and D5 (ESP_RST), all SMF5.0A (SOD-123F), go right at J1 with a
-short path to GND. One part for all three; the SP0502BAHT array used before is not stocked at JLCPCB.
-Their few hundred pF on TXD/RST are harmless at 9600 baud (RST already has 100 nF on the keg20 side). D3 clamps above U4's 6 V absolute maximum: it is for ESD and spikes,
+D3 (SMF5.0A, SOD-123F, on +5V) and D4 (PESD3V3S2UT, SOT-23, common anode: pins 1/2 on
+ESP_TXD and ESP_RST, pin 3 to GND) go right at J1 with a short path to GND. D4 replaces the
+SP0502BAHT (same pinout), which is not stocked at JLCPCB; 3.3 V working voltage fits the 3.3 V lines. D3 clamps above U4's 6 V absolute maximum: it is for ESD and spikes,
 not for sustained overvoltage. ESP_RXD and the load cell inputs have no ESD parts.
 D1 covers reversed polarity on J7 only. Reversed 5 V on J1 shorts through D3, and a J1
 plug put in backwards puts 5 V on the 3V3 pin: use a keyed connector (decided at layout).
@@ -270,7 +270,7 @@ never both. If the reading falls with load, swap S+ and S− (or invert it in so
 ## JLCPCB sourcing
 
 Every assembled part has an `LCSC` field in the schematic (BOM export for JLCPCB assembly).
-14 BOM lines; checked on jlcsearch 2026-12-02. "basic" = no extended-part fee.
+16 BOM lines; checked on jlcsearch 2026-12-02. "basic" = no extended-part fee.
 
 | parts | value | LCSC | type |
 |---|---|---|---|
@@ -282,8 +282,10 @@ Every assembled part has an `LCSC` field in the schematic (BOM export for JLCPCB
 | C3 C5 C8 C9 | 1u 0603 X5R 50 V | C15849 | basic |
 | C1 | 4u7 0805 X5R 25 V | C1779 | basic |
 | C6 C10 | 100n C0G 1206 (GRM3195C1H104GA05D) | C907944 | extended |
-| D1 D2 | SS14 SMA | C2480 | basic |
-| D3 D4 D5 | SMF5.0A SOD-123F | C46956403 | extended |
+| D1 | SS14 SMA | C2480 | basic |
+| D2 | 1N5819WS SOD-323 | C191023 | basic |
+| D3 | SMF5.0A SOD-123F | C46956403 | extended |
+| D4 | PESD3V3S2UT SOT-23 (Nexperia) | C7508770 | extended |
 | U1 | MSP430FR2111IPW16R | C2052845 | extended (FR2100IPW16R: C2870878) |
 | U2 | ADS1231IDR | C486034 | extended |
 | U3 | DS18B20+ TO-92 (Maxim, not a clone) | C9753 | extended, THT |
@@ -437,6 +439,6 @@ Still open:
 - [ ] Does an FR2xx also need a reset after power-up with TEST high (as the G2553)? Not tested on the FR2311 in
       a controlled way; once it came up by itself after a power cycle (cause brownout)
 - [ ] Spy-Bi-Wire over J8 with R2 4k7 (TI's reference circuit: 47k)
-- [ ] Check the D3–D5 ratings in their datasheets before ordering
+- [ ] Check the D3/D4 ratings in their datasheets before ordering
 - [ ] Check timing on the scope: 1-wire slots and the read sample point
 - [ ] Unplug each sensor and check the error frames (`h01`/`h02`, `t01`/`t02`)
