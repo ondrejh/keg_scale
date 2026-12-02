@@ -665,7 +665,7 @@
         "uuid": "f00e49b5-722d-4f9c-8d92-d405db17b71c"
       }
     ],
-    "used_designators": "#PWR32,R5-7",
+    "used_designators": "#PWR32,H1-2,R5-7",
     "variants": []
   },
   "sheets": [

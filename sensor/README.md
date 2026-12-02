@@ -89,11 +89,11 @@ J1 connects to the keg20 board header J1 (`fw20/README.md`). The pin numbers are
 
   3  ESP_TXD ──┬──[ R5 330R ]──┬──────┬──────┬────────────── 12  P1.6 / UCA0RXD / BSLRX
                D4              │      │      └─ JP3 ─┬────── 3   TEST / SBWTCK
-                               │      │              ├─[ R8 10k, not fitted ]─ GND
+                               │      │              ├─[ R8 4k7, not fitted ]─ GND
                                │      │              └─ J8-2
                                │      └─[ R7 4k7 ]─ 3V3
                              JP2 (open)
-                               └──►|── D2 ──┐  (anode at JP2, cathode at TXD)
+                               └──►|── D2 ──┐  (SS14; anode at JP2, cathode at TXD)
   2  ESP_RXD ─────[ R6 330R ]───────────────┴─────────────── 11  P1.7 / UCA0TXD / BSLTX
   4  ESP_RST ──┬──[ R1 330R ]──┬──────────────────────────── 4   RST / NMI / SBWTDIO
                D4              ├─[ R2 4k7 ]─ 3V3
@@ -126,7 +126,8 @@ J1 connects to the keg20 board header J1 (`fw20/README.md`). The pin numbers are
   With JP1 2-3 the MCU shares it; readings may be slightly noisier.
 - U4 input: 5.5 V max (6 V absolute max). D1 does not protect against overvoltage.
 - U4 output capacitance must stay **0.7–10 µF**: 2.2 µF now (C4 C5 C9 C11), 8.1 µF
-  with JP1 2-3 (adds C1 C2 C3 C7). C9: X7R, 10 V or higher.
+  with JP1 2-3 (adds C1 C2 C3 C7). All 1 µF are the same 0603 part (C15849, 50 V X5R, so
+  little DC-bias loss at 3.3 V). X5R is rated to 85 °C, enough for a keg.
 - R9 with C8 damps the ringing when a powered cable is plugged in.
 - J7 also powers the keg20 board through J1-6 (intended). With USB plugged in at the same time it
   may feed back into it, so leave J1-6 open or add a second Schottky there.
@@ -136,8 +137,9 @@ J1 connects to the keg20 board header J1 (`fw20/README.md`). The pin numbers are
 
 ### ESD
 
-D3 (SMF5V0A, on +5V) and D4 (SP0502BAHT, on ESP_TXD and ESP_RST) go right at J1 with a
-short path to GND. D3 clamps above U4's 6 V absolute maximum: it is for ESD and spikes,
+D3 (+5V), D4 (ESP_TXD) and D5 (ESP_RST), all SMF5.0A (SOD-123F), go right at J1 with a
+short path to GND. One part for all three; the SP0502BAHT array used before is not stocked at JLCPCB.
+Their few hundred pF on TXD/RST are harmless at 9600 baud (RST already has 100 nF on the keg20 side). D3 clamps above U4's 6 V absolute maximum: it is for ESD and spikes,
 not for sustained overvoltage. ESP_RXD and the load cell inputs have no ESD parts.
 D1 covers reversed polarity on J7 only. Reversed 5 V on J1 shorts through D3, and a J1
 plug put in backwards puts 5 V on the 3V3 pin: use a keyed connector (decided at layout).
@@ -207,7 +209,7 @@ on **J8** (footprint `POGO_PADS_3` in `schematic/lib/keg01.pretty`).
 - Unplug J1: the host and the 100 nF on the keg20 RST line load the signals.
 - J8 has no supply pin. Power the board from J7 with JP1 on 2-3 and keep the programmer at 3.3 V.
 - JP2 must be open while JP3 is bridged, otherwise MSP TXD can pull TEST low through D2.
-- If TEST on the UART line is the problem, cut JP3 and fit R8 (10k to GND). R8 does nothing
+- If TEST on the UART line is the problem, cut JP3 and fit R8 (4k7 to GND). R8 does nothing
   useful while JP3 is bridged (R7 and the host hold the line high). R7 stays on MSP RX.
   UART BSL entry doesn't work with JP3 cut, J8 is then the way to program the chip.
 
@@ -242,8 +244,9 @@ Datasheet SBAS414D.
 - E− returns through the ADS1231 switch (SW, max 30 mA). It is open in power-down and
   standby, so E− is not GND. VREFN is sensed at E−.
 - C6 100 nF C0G goes close to the CAP pins.
-- Input filter for J2 and J3–J6: R10/R11 100R in series with S+/S−, C10 100 nF C0G between
-  AINP and AINN (~8 kHz). Place it at U2 pins 7 and 8.
+- Input filter for J2 and J3–J6: R10/R11 330R in series with S+/S−, C10 100 nF C0G between
+  AINP and AINN (~2.4 kHz). 330R is the same part as R1/R5/R6; with the ±2 nA differential
+  input current it adds at most ~1.3 µV constant offset (calibrated out). Place it at U2 pins 7 and 8.
 - C11 100 nF between VREFP and VREFN, at U2 pins 10 and 9 (E− is not GND).
 
 ### Load cells
@@ -263,6 +266,30 @@ Cells with 6 wires have two sense wires: join SEN+ to E+ and SEN− to E−, nev
 
 White wires join J3–J4 and J5–J6, black wires join J4–J5 and J6–J3. Use J2 **or** J3–J6,
 never both. If the reading falls with load, swap S+ and S− (or invert it in software).
+
+## JLCPCB sourcing
+
+Every assembled part has an `LCSC` field in the schematic (BOM export for JLCPCB assembly).
+14 BOM lines; checked on jlcsearch 2026-12-02. "basic" = no extended-part fee.
+
+| parts | value | LCSC | type |
+|---|---|---|---|
+| R1 R5 R6 R10 R11 | 330R 0603 | C23138 | basic |
+| R2 R4 R7 (R8 DNP) | 4k7 0603 | C23162 | basic |
+| R3 | 100k 0603 | C25803 | basic |
+| R9 | 10R 0603 | C22859 | basic |
+| C2 C4 C7 C11 | 100n 0603 X7R 50 V | C14663 | basic |
+| C3 C5 C8 C9 | 1u 0603 X5R 50 V | C15849 | basic |
+| C1 | 4u7 0805 X5R 25 V | C1779 | basic |
+| C6 C10 | 100n C0G 1206 (GRM3195C1H104GA05D) | C907944 | extended |
+| D1 D2 | SS14 SMA | C2480 | basic |
+| D3 D4 D5 | SMF5.0A SOD-123F | C46956403 | extended |
+| U1 | MSP430FR2111IPW16R | C2052845 | extended (FR2100IPW16R: C2870878) |
+| U2 | ADS1231IDR | C486034 | extended |
+| U3 | DS18B20+ TO-92 (Maxim, not a clone) | C9753 | extended, THT |
+| U4 | XLP5907MFX-3.3-XC (clone of LP5907MFX-3.3) | C51953292 | extended, **check**: TI's LP5907MFX-3.3 was not found |
+
+Connectors, solder jumpers, J8 pogo pads and mounting holes have no LCSC number (not assembled).
 
 ## Protocol (MSP → ESP)
 
@@ -410,6 +437,6 @@ Still open:
 - [ ] Does an FR2xx also need a reset after power-up with TEST high (as the G2553)? Not tested on the FR2311 in
       a controlled way; once it came up by itself after a power cycle (cause brownout)
 - [ ] Spy-Bi-Wire over J8 with R2 4k7 (TI's reference circuit: 47k)
-- [ ] Check the D3/D4 ratings in their datasheets before ordering
+- [ ] Check the D3–D5 ratings in their datasheets before ordering
 - [ ] Check timing on the scope: 1-wire slots and the read sample point
 - [ ] Unplug each sensor and check the error frames (`h01`/`h02`, `t01`/`t02`)
